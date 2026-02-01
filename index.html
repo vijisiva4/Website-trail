@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Primary Meta Tags -->
+  <title id="page-title">Professional Web Design Services | WebPro Design</title>
+  <meta name="title" id="meta-title" content="Professional Web Design Services | WebPro Design">
+  <meta name="description" id="meta-description" content="Modern web design services for businesses. We create fast, beautiful, and conversion-focused websites. Custom solutions for business websites, e-commerce, landing pages, and redesigns.">
+  <meta name="keywords" id="meta-keywords" content="web design, web development, business websites, e-commerce, landing pages, website redesign, modern design">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="7">
+  <meta name="author" content="WebPro Design Services">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://webprodesign.com/">
+  <meta property="og:title" id="og-title" content="Professional Web Design Services | WebPro Design">
+  <meta property="og:description" id="og-description" content="Modern web design services for businesses. We create fast, beautiful, and conversion-focused websites.">
+  <meta property="og:image" content="https://webprodesign.com/og-image.jpg">
+  <meta property="og:site_name" content="WebPro Design">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://webprodesign.com/">
+  <meta property="twitter:title" id="twitter-title" content="Professional Web Design Services | WebPro Design">
+  <meta property="twitter:description" id="twitter-description" content="Modern web design services for businesses. We create fast, beautiful, and conversion-focused websites.">
+  <meta property="twitter:image" content="https://webprodesign.com/og-image.jpg">
+  
+  <!-- Canonical -->
+  <link rel="canonical" id="canonical" href="https://webprodesign.com/">
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#6366f1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json" id="schema-org">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "WebPro Design Services",
+    "url": "https://webprodesign.com",
+    "logo": "https://webprodesign.com/logo.png",
+    "description": "Professional web design and development services",
+    "sameAs": [
+      "https://www.facebook.com/webpro",
+      "https://www.twitter.com/webpro",
+      "https://www.linkedin.com/company/webpro",
+      "https://www.instagram.com/webpro"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-555-123-4567",
+      "contactType": "Customer Service",
+      "email": "vijisiva4@hotmail.co.uk",
+      "areaServed": "US",
+      "availableLanguage": "en"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Web Street",
+      "addressLocality": "Tech City",
+      "addressRegion": "TC",
+      "postalCode": "12345",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">WebPro</div>
+      <div class="nav-items">
+        <a href="#" class="nav-item active" onclick="showPage('home', event)">Home</a>
+        
+        <!-- Services Dropdown -->
+        <div class="nav-dropdown">
+          <a href="#" class="nav-item" onclick="event.preventDefault(); toggleDropdown(event)">Services ▾</a>
+          <div class="dropdown-menu">
+            <a href="#" class="dropdown-item" onclick="showPage('business', event)">Business Websites</a>
+            <a href="#" class="dropdown-item" onclick="showPage('ecommerce', event)">E-commerce Solutions</a>
+            <a href="#" class="dropdown-item" onclick="showPage('landing', event)">Landing Pages</a>
+            <a href="#" class="dropdown-item" onclick="showPage('redesign', event)">Website Redesign</a>
+          </div>
+        </div>
+
+        <!-- Solutions Dropdown -->
+        <div class="nav-dropdown">
+          <a href="#" class="nav-item" onclick="event.preventDefault(); toggleDropdown(event)">Solutions ▾</a>
+          <div class="dropdown-menu">
+            <a href="#" class="dropdown-item" onclick="showPage('business', event)">For Small Business</a>
+            <a href="#" class="dropdown-item" onclick="showPage('ecommerce', event)">For Retailers</a>
+            <a href="#" class="dropdown-item" onclick="showPage('business', event)">For Startups</a>
+            <a href="#" class="dropdown-item" onclick="showPage('redesign', event)">For Existing Sites</a>
+          </div>
+        </div>
+        
+        <a href="#" class="nav-item" onclick="showPage('contact', event)">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <section id="home-page" class="page active" 
+    data-seo-title="Professional Web Design Services | WebPro Design"
+    data-seo-description="Modern web design services for businesses. We create fast, beautiful, and conversion-focused websites. Custom solutions for every business need."
+    data-seo-keywords="web design, web development, business websites, modern design, responsive design"
+    data-canonical="https://webprodesign.com/">
+    
+    <!-- Hero Slider -->
+    <div class="hero-slider">
+      <div class="slider-container">
+        <!-- Slide 1 -->
+        <div class="slide fade-in">
+          <div class="hero">
+            <h1>Professional Web Design Services</h1>
+            <p>I build modern, fast, and beautiful websites for businesses</p>
+            <div class="cta-buttons">
+              <button class="btn btn-primary" onclick="showPage('business', event)">Explore Services</button>
+              <button class="btn btn-secondary" onclick="showPage('contact', event)">Get Started</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide fade-in">
+          <div class="hero" style="background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);">
+            <h1>Custom E-commerce Solutions</h1>
+            <p>Launch your online store and start selling globally</p>
+            <div class="cta-buttons">
+              <button class="btn btn-primary" onclick="showPage('ecommerce', event)">View E-commerce</button>
+              <button class="btn btn-secondary" onclick="showPage('contact', event)">Get Your Store</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide fade-in">
+          <div class="hero" style="background: linear-gradient(135deg, #06b6d4 0%, #6366f1 100%);">
+            <h1>High-Converting Landing Pages</h1>
+            <p>Turn visitors into customers with optimized pages</p>
+            <div class="cta-buttons">
+              <button class="btn btn-primary" onclick="showPage('landing', event)">View Landing Pages</button>
+              <button class="btn btn-secondary" onclick="showPage('contact', event)">Create Campaign</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide fade-in">
+          <div class="hero" style="background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);">
+            <h1>Modernize Your Website</h1>
+            <p>Fresh design and improved performance for your outdated site</p>
+            <div class="cta-buttons">
+              <button class="btn btn-primary" onclick="showPage('redesign', event)">View Redesign</button>
+              <button class="btn btn-secondary" onclick="showPage('contact', event)">Start Redesign</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button class="slider-btn prev" onclick="changeSlide(-1)" title="Previous Slide">❮</button>
+        <button class="slider-btn next" onclick="changeSlide(1)" title="Next Slide">❯</button>
+      </div>
+
+      <!-- Slider Indicators -->
+      <div class="slider-indicators">
+        <span class="indicator" onclick="currentSlide(0)"></span>
+        <span class="indicator" onclick="currentSlide(1)"></span>
+        <span class="indicator" onclick="currentSlide(2)"></span>
+        <span class="indicator" onclick="currentSlide(3)"></span>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚀</div>
+          <h3>Fast & Responsive</h3>
+          <p>Lightning-fast websites optimized for all devices and browsers</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Modern Design</h3>
+          <p>Contemporary designs that make your brand stand out</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure & Reliable</h3>
+          <p>Enterprise-level security and 99.9% uptime guarantee</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Smart Solutions</h3>
+          <p>Custom solutions tailored to your business needs</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="how-it-works">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Consultation</h3>
+          <p>We meet with you to understand your goals, target audience, and vision for your website.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Design</h3>
+          <p>Our designers create beautiful mockups and wireframes for your approval before development.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Development</h3>
+          <p>We code your website with the latest technologies ensuring performance and security.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Launch & Support</h3>
+          <p>We deploy your site and provide ongoing support to keep it running smoothly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Preview Section -->
+    <div class="services-preview">
+      <h2 class="section-title">Our Services</h2>
+      <div class="services-cards-grid">
+        <div class="service-preview-card" onclick="showPage('business', event)">
+          <div class="service-icon">🏢</div>
+          <h3>Business Websites</h3>
+          <p>Professional websites that establish your online presence and attract customers</p>
+          <span class="learn-more">Learn More →</span>
+        </div>
+        <div class="service-preview-card" onclick="showPage('ecommerce', event)">
+          <div class="service-icon">🛍️</div>
+          <h3>E-commerce</h3>
+          <p>Complete online stores with payment integration and inventory management</p>
+          <span class="learn-more">Learn More →</span>
+        </div>
+        <div class="service-preview-card" onclick="showPage('landing', event)">
+          <div class="service-icon">🎯</div>
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to capture leads and drive sales</p>
+          <span class="learn-more">Learn More →</span>
+        </div>
+        <div class="service-preview-card" onclick="showPage('redesign', event)">
+          <div class="service-icon">✨</div>
+          <h3>Redesign</h3>
+          <p>Modernize your existing website with fresh design and improved UX</p>
+          <span class="learn-more">Learn More →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="testimonials-section">
+      <h2 class="section-title">What Clients Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"WebPro completely transformed our online presence. The website is beautiful, fast, and has increased our leads by 150%!"</p>
+          <div class="client-info">
+            <div class="client-avatar">JM</div>
+            <div>
+              <h4>John Mitchell</h4>
+              <p>CEO, Mitchell's Retail</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Outstanding work! The team was professional, responsive, and delivered beyond our expectations. Highly recommended!"</p>
+          <div class="client-info">
+            <div class="client-avatar">SR</div>
+            <div>
+              <h4>Sarah Rodriguez</h4>
+              <p>Founder, Tech Startups Inc</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Our sales have tripled since launching the new website. The design is modern and the performance is incredible!"</p>
+          <div class="client-info">
+            <div class="client-avatar">DB</div>
+            <div>
+              <h4>David Brown</h4>
+              <p>Manager, Fashion & Style</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats-section">
+      <div class="stat-item">
+        <h3 class="stat-number">200+</h3>
+        <p>Websites Built</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number">150+</h3>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number">8+</h3>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-item">
+        <h3 class="stat-number">99.9%</h3>
+        <p>Uptime Guarantee</p>
+      </div>
+    </div>
+
+    <!-- Final CTA Section -->
+    <div class="final-cta">
+      <h2>Ready to Build Your Online Presence?</h2>
+      <p>Let's create something amazing together. Get in touch with us today!</p>
+      <div class="cta-buttons">
+        <button class="btn btn-primary" onclick="showPage('contact', event)">Start Your Project</button>
+        <button class="btn btn-secondary" onclick="showPage('business', event)">View Our Work</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS WEBSITES PAGE -->
+  <section id="business-page" class="page"
+    data-seo-title="Professional Business Websites | Web Design Services"
+    data-seo-description="Create a professional business website that attracts customers. Responsive design, fast performance, SEO optimized. Affordable pricing plans starting at $499."
+    data-seo-keywords="business websites, professional web design, company website, responsive design, SEO"
+    data-canonical="https://webprodesign.com/business-websites/">
+    <div class="page-header">
+      <h1 class="fade-in">Business Websites</h1>
+      <p class="fade-in-delay">Professional websites tailored for your business needs</p>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="service-overview">
+        <h2>What We Offer</h2>
+        <p>We create professional business websites that establish your online presence and attract customers. Our business websites are designed with your goals in mind.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="service-card">
+          <div class="card-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Perfect look on desktop, tablet, and mobile devices. Your website works everywhere your customers are.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">⚡</div>
+          <h3>High Performance</h3>
+          <p>Optimized for speed with load times under 2 seconds. Fast websites rank higher in search results.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">🔍</div>
+          <h3>SEO Optimized</h3>
+          <p>Built-in SEO best practices to help you rank on Google and attract organic traffic.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">📊</div>
+          <h3>Analytics Ready</h3>
+          <p>Integrated analytics tracking to monitor visitor behavior and measure success.</p>
+        </div>
+      </div>
+
+      <div class="pricing-section">
+        <h2>Pricing Plans</h2>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3>Starter</h3>
+            <div class="price">$499</div>
+            <ul>
+              <li>5 Pages</li>
+              <li>Responsive Design</li>
+              <li>Basic SEO</li>
+              <li>Email Support</li>
+            </ul>
+          </div>
+          <div class="pricing-card featured">
+            <h3>Professional</h3>
+            <div class="price">$999</div>
+            <ul>
+              <li>Unlimited Pages</li>
+              <li>Advanced SEO</li>
+              <li>Analytics Setup</li>
+              <li>Priority Support</li>
+            </ul>
+          </div>
+          <div class="pricing-card">
+            <h3>Enterprise</h3>
+            <div class="price">Custom</div>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Custom Features</li>
+              <li>Dedicated Support</li>
+              <li>Maintenance Plan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-COMMERCE PAGE -->
+  <section id="ecommerce-page" class="page"
+    data-seo-title="E-commerce Web Development | Online Store Solutions"
+    data-seo-description="Build your online store with our e-commerce solutions. Payment integration, inventory management, secure transactions. Start selling online today!"
+    data-seo-keywords="e-commerce, online store, shopping cart, payment gateway, e-commerce development"
+    data-canonical="https://webprodesign.com/ecommerce/">
+    <div class="page-header">
+      <h1 class="fade-in">E-commerce Solutions</h1>
+      <p class="fade-in-delay">Complete online store solutions to boost your sales</p>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="service-overview">
+        <h2>Launch Your Online Store</h2>
+        <p>We build powerful e-commerce platforms that convert visitors into customers. From product catalogs to secure payments, we've got everything covered.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="service-card">
+          <div class="card-icon">🛒</div>
+          <h3>Shopping Cart</h3>
+          <p>Intuitive shopping cart with multiple payment gateways. Stripe, PayPal, and more integrated.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">📦</div>
+          <h3>Inventory Management</h3>
+          <p>Real-time inventory tracking, stock alerts, and automated reorder notifications.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">💳</div>
+          <h3>Secure Payments</h3>
+          <p>SSL encryption and PCI compliance for safe transactions. Your customers' data is protected.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">📈</div>
+          <h3>Sales Analytics</h3>
+          <p>Detailed reports on sales, customer behavior, and revenue trends. Make data-driven decisions.</p>
+        </div>
+      </div>
+
+      <div class="cta-section">
+        <h2>Ready to Start Selling Online?</h2>
+        <p>Let's build your e-commerce empire together</p>
+        <button class="btn btn-primary" onclick="showPage('contact', event)">Get Your Store</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANDING PAGES -->
+  <section id="landing-page" class="page"
+    data-seo-title="High-Converting Landing Pages | Lead Generation"
+    data-seo-description="Increase conversions with our high-converting landing pages. A/B tested, conversion focused design. Capture leads and drive sales effectively."
+    data-seo-keywords="landing pages, conversion optimization, lead generation, sales pages, landing page design"
+    data-canonical="https://webprodesign.com/landing-pages/">
+    <div class="page-header">
+      <h1 class="fade-in">High-Converting Landing Pages</h1>
+      <p class="fade-in-delay">Turn visitors into customers with optimized landing pages</p>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="service-overview">
+        <h2>Increase Your Conversions</h2>
+        <p>Landing pages are specialized pages designed with a single goal: convert visitors. We create persuasive, focused landing pages that drive results.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="service-card">
+          <div class="card-icon">🎯</div>
+          <h3>Conversion Focused</h3>
+          <p>Every element is designed to guide visitors toward your goal—sign-ups, purchases, or inquiries.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">🧪</div>
+          <h3>A/B Testing</h3>
+          <p>We test different versions to find what converts best. Continuous optimization for better results.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">🎨</div>
+          <h3>Custom Design</h3>
+          <p>Unique designs that match your brand and resonate with your target audience.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">📢</div>
+          <h3>Lead Generation</h3>
+          <p>Integrated forms and email automation to capture and nurture leads effectively.</p>
+        </div>
+      </div>
+
+      <div class="benefits-list">
+        <h2>Why Landing Pages Work</h2>
+        <ul class="benefits">
+          <li>Reduce distractions with focused messaging</li>
+          <li>Increase conversion rates by 40-70%</li>
+          <li>Perfect for campaigns and promotions</li>
+          <li>Easy to test and optimize</li>
+          <li>Cost-effective marketing tool</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBSITE REDESIGN PAGE -->
+  <section id="redesign-page" class="page"
+    data-seo-title="Website Redesign Services | Modern Web Design"
+    data-seo-description="Modernize your outdated website. Fresh design, better performance, improved UX. Keep your content and data, get a brand new look."
+    data-seo-keywords="website redesign, web redesign, modernization, UX improvement, responsive redesign"
+    data-canonical="https://webprodesign.com/website-redesign/">
+    <div class="page-header">
+      <h1 class="fade-in">Website Redesign Services</h1>
+      <p class="fade-in-delay">Modernize your outdated website</p>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="service-overview">
+        <h2>Give Your Website a Fresh Look</h2>
+        <p>Is your website looking outdated? We modernize existing websites with fresh designs, better functionality, and improved user experience. Keep all your content and data while getting a brand new look.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="service-card">
+          <div class="card-icon">🔄</div>
+          <h3>Seamless Migration</h3>
+          <p>We preserve your content and data while building a modern site. Zero downtime transition.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">🎨</div>
+          <h3>Modern Design</h3>
+          <p>Latest design trends, modern typography, and contemporary layouts that impress visitors.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">⚙️</div>
+          <h3>Better Functionality</h3>
+          <p>Add new features, improve navigation, and enhance user experience based on current standards.</p>
+        </div>
+        <div class="service-card">
+          <div class="card-icon">🔐</div>
+          <h3>Security Updates</h3>
+          <p>Modern security protocols, SSL certificates, and regular updates to keep your site safe.</p>
+        </div>
+      </div>
+
+      <div class="comparison-section">
+        <h2>Before & After Results</h2>
+        <div class="comparison-grid">
+          <div class="comparison-item">
+            <h3>Before</h3>
+            <p>Slow loading times</p>
+            <p>Not mobile-friendly</p>
+            <p>Outdated design</p>
+            <p>Poor user experience</p>
+          </div>
+          <div class="comparison-item">
+            <h3>After</h3>
+            <p>Lightning fast</p>
+            <p>Fully responsive</p>
+            <p>Modern & beautiful</p>
+            <p>Exceptional UX</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section id="contact-page" class="page"
+    data-seo-title="Contact Us | WebPro Design Services"
+    data-seo-description="Get in touch with our web design team. Contact us for a free consultation. Fast response time and professional service guaranteed."
+    data-seo-keywords="contact us, web design inquiry, free consultation, customer support"
+    data-canonical="https://webprodesign.com/contact/">
+    <div class="page-header">
+      <h1 class="fade-in">Get In Touch</h1>
+      <p class="fade-in-delay">Ready to start your next project?</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-form">
+        <h2>Send us a Message</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Tell us about your project..." rows="5"></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <div class="info-item">
+          <h3>📧 Email</h3>
+          <p><a href="mailto:vijisiva4@hotmail.co.uk">vijisiva4@hotmail.co.uk</a></p>
+        </div>
+        <div class="info-item">
+          <h3>⏰ Response Time</h3>
+          <p>We respond within 24 hours</p>
+        </div>
+        <div class="info-item">
+          <h3>💬 Let's Talk</h3>
+          <p>Have a question? We're here to help</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Footer Main Content -->
+      <div class="footer-content">
+        <!-- Brand Section -->
+        <div class="footer-section">
+          <h3 class="footer-logo">WebPro</h3>
+          <p class="footer-desc">Creating modern, beautiful websites that drive business growth and customer engagement.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="Twitter">🐦</a>
+            <a href="#" class="social-link" title="LinkedIn">💼</a>
+            <a href="#" class="social-link" title="Instagram">📷</a>
+          </div>
+        </div>
+
+        <!-- Services Links -->
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#" onclick="showPage('business', event)">Business Websites</a></li>
+            <li><a href="#" onclick="showPage('ecommerce', event)">E-commerce Solutions</a></li>
+            <li><a href="#" onclick="showPage('landing', event)">Landing Pages</a></li>
+            <li><a href="#" onclick="showPage('redesign', event)">Website Redesign</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Links -->
+        <div class="footer-section">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#" onclick="showPage('home', event)">Home</a></li>
+            <li><a href="#" onclick="showPage('business', event)">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Links -->
+        <div class="footer-section">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" onclick="showPage('contact', event)">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Support Center</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-section">
+          <h4>Get In Touch</h4>
+          <ul class="footer-info">
+            <li>📧 <a href="mailto:vijisiva4@hotmail.co.uk">vijisiva4@hotmail.co.uk</a></li>
+            <li>📱 +1 (555) 123-4567</li>
+            <li>📍 123 Web Street, Tech City, TC 12345</li>
+            <li>⏰ Mon-Fri: 9AM-6PM EST</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          <p>&copy; 2026 WebPro Design Services. All rights reserved.</p>
+        </div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span>•</span>
+          <a href="#">Terms of Service</a>
+          <span>•</span>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+  <script src="script.js"></script>
+</body>
+</html>
